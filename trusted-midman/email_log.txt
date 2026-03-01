@@ -1,0 +1,144 @@
+To: buyer@test.com
+Subject: Transaction #1 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: seller@test.com
+Subject: Transaction #1 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: testmidman@gmail.com
+Subject: Transaction #1 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: buyer@test.com
+Subject: Transaction #1 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: seller@test.com
+Subject: Transaction #1 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: testmidman@gmail.com
+Subject: Transaction #1 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: buyer@test.com
+Subject: Transaction #1 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: seller@test.com
+Subject: Transaction #1 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: testmidman@gmail.com
+Subject: Transaction #1 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: buyer@test.com
+Subject: Transaction #1 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
+To: seller@test.com
+Subject: Transaction #1 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
+To: testmidman@gmail.com
+Subject: Transaction #1 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
+To: buyer@test.com
+Subject: Transaction #3 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: seller@test.com
+Subject: Transaction #3 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: testmidman@gmail.com
+Subject: Transaction #3 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: buyer@test.com
+Subject: Transaction #3 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: seller@test.com
+Subject: Transaction #3 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: testmidman@gmail.com
+Subject: Transaction #3 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: buyer@test.com
+Subject: Transaction #3 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: seller@test.com
+Subject: Transaction #3 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: testmidman@gmail.com
+Subject: Transaction #3 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: buyer@test.com
+Subject: Transaction #3 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
+To: seller@test.com
+Subject: Transaction #3 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
+To: testmidman@gmail.com
+Subject: Transaction #3 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
+To: buyer@test.com
+Subject: Transaction #4 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: seller@test.com
+Subject: Transaction #4 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: testmidman@gmail.com
+Subject: Transaction #4 Status Update
+Message: Payment has been held by midman. Seller can now ship the item.
+---
+To: buyer@test.com
+Subject: Transaction #4 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: seller@test.com
+Subject: Transaction #4 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: testmidman@gmail.com
+Subject: Transaction #4 Status Update
+Message: Seller has marked the item as shipped. Please confirm receipt when you receive it.
+---
+To: buyer@test.com
+Subject: Transaction #4 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: seller@test.com
+Subject: Transaction #4 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: testmidman@gmail.com
+Subject: Transaction #4 Status Update
+Message: Buyer has confirmed receipt. Midman will release payment soon.
+---
+To: buyer@test.com
+Subject: Transaction #4 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
+To: seller@test.com
+Subject: Transaction #4 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
+To: testmidman@gmail.com
+Subject: Transaction #4 Status Update
+Message: Transaction completed successfully! Thank you for using Trusted Midman.
+---
